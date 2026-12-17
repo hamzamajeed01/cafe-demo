@@ -6,7 +6,7 @@ MENU = {
 
 
 def greeting():
-    return "Hello"
+    return "Hi there, what can I get you?"
 
 
 def total(items):
