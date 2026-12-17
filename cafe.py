@@ -6,7 +6,7 @@ MENU = {
 
 
 def greeting():
-    return "Hello"
+    return "Welcome to Corner Cafe"
 
 
 def total(items):
