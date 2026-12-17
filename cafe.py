@@ -1,6 +1,7 @@
 MENU = {
     "tea": 2.00,
     "coffee": 3.00,
+    "sandwich": 6.00,
 }
 
 
@@ -21,4 +22,4 @@ def print_receipt(items):
 
 
 if __name__ == "__main__":
-    print_receipt(["tea", "coffee"])
+    print_receipt(["coffee", "sandwich"])
