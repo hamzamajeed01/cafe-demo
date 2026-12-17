@@ -11,6 +11,7 @@ def greeting():
 
 def total(items):
     amount = sum(MENU[item] for item in items)
+    amount = amount - 1.00  # 1.00 off every order
     return amount
 
 
